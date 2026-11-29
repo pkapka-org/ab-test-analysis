@@ -1,0 +1,53 @@
+{
+  "ground_truth": {
+    "true_lift_pp": 1.5,
+    "true_rev_uplift": 2.0
+  },
+  "primary_proportion_test": {
+    "lift_pp": 1.7,
+    "z": 3.252,
+    "p_value": 0.00114,
+    "ci95_pp": [
+      0.676,
+      2.724
+    ]
+  },
+  "power": {
+    "n_per_arm_used": 8000,
+    "n_needed_for_1.5pp_mde_at_80pct": 7756,
+    "achieved_power": 0.812
+  },
+  "multiple_comparisons": {
+    "p_values": [
+      0.00114,
+      0.73895,
+      0.79957,
+      0.17766,
+      0.21277
+    ],
+    "bonferroni_reject": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "benjamini_hochberg_reject": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "continuous_metric": {
+    "welch_lift": 1.817,
+    "welch_p": 0.0
+  },
+  "cuped": {
+    "theta": 0.595,
+    "variance_reduction_pct": 34.8,
+    "p_raw": 0.0,
+    "p_cuped": 0.0
+  }
+}
